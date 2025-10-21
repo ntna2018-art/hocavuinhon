@@ -1,0 +1,128 @@
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: url('b1.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+  transition: background-image 1s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+#content {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+
+#control {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+}
+
+#control button {
+  margin: 4px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#control button:hover {
+  background-color: rgba(0,0,0,0.7);
+}
+
+
+#shark, #diver,#diver2,#diver3, #turtle, #fish, #bubbles {
+  position: absolute;
+}
+
+
+#shark img { width: 200px; }
+#shark {
+  animation: Shark 10s linear infinite;
+}
+
+@keyframes Shark {
+  0%   { left: 100px; top: 400px; transform: scaleX(1); }
+  25%  { left: 800px; top: 400px; }
+  50%  { left: 1100px; top: 200px; transform: scaleX(-1); }
+  75%  { left: 400px; top: 100px; }
+  100% { left: 100px; top: 400px; transform: scaleX(1); }
+}
+
+
+#diver img { width: 150px; }
+#diver {
+  animation: Diver 20s ease-in-out infinite;
+}
+#diver2 img { width: 150px; }
+#diver2 {
+  animation: Diver2 20s ease-in-out infinite ;
+}
+#diver3 img { width: 150px; }
+#diver3 {
+  animation: Diver3 20s ease-in-out infinite ;
+}
+@keyframes Diver {
+  0%   { left: -200px; top: 500px; transform: scaleX(1); }
+  50%  { left: 1600px; top: 300px; transform: scaleX(1); }
+  51%  { transform: scaleX(-1); }
+  100% { left: -300px; top: 300px; transform: scaleX(-1); }
+}
+@keyframes Diver2 {
+  0%   { left: -100px; top: 400px; transform: scaleX(1); }
+  50%  { left: 1200px; top: 300px; transform: scaleX(1); }
+  51%  { transform: scaleX(-1); }
+  100% { left: 100px; top: 500px; transform: scaleX(-1); }
+}
+@keyframes Diver3 {
+  0%   { left: 100px; top: 500px; transform: scaleX(1); }
+  50%  { left: 1300px; top: 300px; transform: scaleX(1); }
+  51%  { transform: scaleX(-1); }
+  100% { left: -100px; top: 500px; transform: scaleX(-1); }
+}
+
+#turtle img { width: 120px; }
+#turtle {
+  animation: Turtle 18s ease-in-out infinite;
+}
+
+@keyframes Turtle {
+  0%   { left: -150px; top: 350px; transform: scaleX(1); }
+  50%  { left: 1100px; top: 250px; transform: scaleX(1); }
+  51%  { transform: scaleX(-1); }
+  100% { left: -150px; top: 350px; transform: scaleX(-1); }
+}
+
+#fish img { width: 80px; }
+#fish {
+  animation: Fish 8s linear infinite;
+}
+
+@keyframes Fish {
+  0%   { left: -100px; top: 200px; transform: scaleX(1); }
+  50%  { left: 1100px; top: 180px; transform: scaleX(1); }
+  51%  { transform: scaleX(-1); }
+  100% { left: -100px; top: 200px; transform: scaleX(-1); }
+}
+
+
+#bubbles img { width: 40px; opacity: 0.8; }
+#bubbles {
+  animation: Bubble 6s linear infinite;
+}
+
+@keyframes Bubble {
+  0%   { left: 600px; top: 600px; opacity: 0; }
+  20%  { opacity: 1; }
+  80%  { opacity: 1; }
+  100% { left: 600px; top: -50px; opacity: 0; }
+}
