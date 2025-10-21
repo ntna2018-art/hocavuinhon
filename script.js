@@ -3,7 +3,7 @@ let bgIndex = 1;
 function doiBackground() {
   bgIndex++;
   if (bgIndex > 3) bgIndex = 1;
-  document.body.style.backgroundImage = `url('/background/b${bgIndex}.jpg')`;
+  document.body.style.backgroundImage = `url('b${bgIndex}.jpg')`;
 }
 
 function music() {
